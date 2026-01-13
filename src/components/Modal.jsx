@@ -48,7 +48,6 @@ const Modal = ({ isOpen, onClose, movie }) => {
                 </button>
 
                 {loading || !details ? (
-                    // LOADING STATE (Podrías incluso hacerlo un componente <LoadingView />)
                     <div className="h-96 flex items-center justify-center text-white">
                         <div className="animate-spin rounded-full h-12 w-12 border-b-2 border-red-600"></div>
                     </div>

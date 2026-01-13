@@ -52,7 +52,6 @@ const Modal = ({ isOpen, onClose, movie }) => {
                         <div className="animate-spin rounded-full h-12 w-12 border-b-2 border-red-600"></div>
                     </div>
                 ) : (
-                    // CONTENIDO DIVIDIDO EN COMPONENTES
                     <div className="overflow-y-auto custom-scrollbar">
 
                         <HeroSection

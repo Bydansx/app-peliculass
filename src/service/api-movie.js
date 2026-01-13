@@ -17,5 +17,14 @@ export const ApiMovie = {
     getMoviesByGenre: async (genreId) => {
         const response = await movieInstance.get('/discover/movie', { params: { with_genres: genreId } });
         return response.data;
+    },
+    getMovieDetails: async (movieId) => {
+        // append_to_response nos ahorra hacer 3 peticiones separadas
+        const response = await movieInstance.get(`/movie/${movieId}`, {
+            params: {
+                append_to_response: 'credits,videos'
+            }
+        });
+        return response.data;
     }
 };
